@@ -23,7 +23,7 @@ Horizon: 8 weeks, Monday 6 July to Sunday 30 August 2026, as in `calendar_bench_
 Pass a calendar to any version, from the repository root:
 
 ```bash
-python v3/src/run_simulation.py calendar_bench_population/ics/free_spirited_social_student_0003.ics
+python v2/src/run_simulation.py calendar_bench_population/ics/free_spirited_social_student_0003.ics
 ```
 
-Version 1 writes its output next to the `.ics`; those files are ignored by git. Versions 2 and 3 write to `v2/output/` and `v3/output/`. See the [manual](../MANUAL.md), section 15.
+Version 1 writes its output next to the `.ics`; those files are ignored by git. Version 2 writes to `v2/output/`. See the [manual](../MANUAL.md), section 14.

@@ -2,14 +2,13 @@
 
 This manual describes how the override simulation works: what it reads, how it decides on overrides, how it builds the executed calendar, and what it writes. The design decisions D1–D15 it refers to are listed in [docs/REPORT.md](docs/REPORT.md), section 4.
 
-The simulation has three versions. Each later version imports the code of the earlier ones and changes nothing in them, so the base described in sections 1–12 still applies to all three.
+The simulation has two versions. Version 2 imports the code of version 1 and changes nothing in it, so the base described in sections 1–12 still applies to both.
 
 | Part | Sections | Version |
 |---|---|---|
 | A | 1–12 | **Version 1**: the base mechanism, its inputs, output and scoring with calendar-bench |
 | B | 13 | **Version 2** (`v2/`): context and persona in the decision, replacement activities, week-long replanning, task-start trigger, health tasks, sensitivity analysis |
-| C | 14 | **Version 3** (`v3/`): review of the day in advance and partial execution |
-| D | 15 | **Input calendars**: the 30 calendars of the calendar-bench population (`calendar_bench_population/`) |
+| C | 14 | **Input calendars**: the 30 calendars of the calendar-bench population (`calendar_bench_population/`) |
 
 ---
 
@@ -321,7 +320,7 @@ The executed `.ics` can be read again by `load_calendar`.
 
 ## 10. Limitations of version 1
 
-Version 2 (section 13) addresses the context and persona inputs, the scenario tasks, replacement activities and the same-day postponement. Version 3 (section 14) adds partial execution and the review in advance.
+Version 2 (section 13) addresses the context and persona inputs, the scenario tasks, replacement activities and the same-day postponement.
 
 - **All parameters are assumptions.** Calibrate them against literature or data, or report a sensitivity analysis.
 - **Task context and persona characteristics** (energy state, Big Five, ...) do not yet enter the probability. Personas only change the parameter set (D15).
@@ -481,72 +480,9 @@ Comparing planning methods is not done in this repository: the plan is to run th
 
 ---
 
-# Part C: Version 3
+# Part C: Input calendars
 
-## 14. Version 3 (`v3/`)
-
-Version 2 had one decision about a planned task, at the moment it is due. Version 3 separates the two moments at which a plan is abandoned in daily life: **revising the plan in advance** (the person knows how full the day is, but not how they will feel later) and **executing at the planned time** (starting or not, then finishing or stopping part-way). Versions 1 and 2 are not changed; `v3/config/v3_config.yaml` holds only the new parameters and reads the rest from `v2/config/v2_config.yaml` (`base_config`).
-
-### 14.1 Running
-
-```bash
-python v3/src/run_simulation.py [calendar.ics]
-python v3/src/stage_ablation.py [calendar.ics] [--replications 10]
-```
-
-Output goes to `v3/output/`.
-
-### 14.2 The stages
-
-| Stage | When | Decision | Inputs |
-|---|---|---|---|
-| 1. Review | `stages.review.time` (07:00) on the day, or the evening before (`mode: evening_before`) | keep / move to a later day / drop | Planned hours left in the day (centred at 8 h), task intensity, conscientiousness and neuroticism; **no** momentary context |
-| 2a. Start | Planned start of the task | none / postpone / skip / replace | The version 2 model (section 13.3) |
-| 2b. Progress | Once a task has started | finish / stop part-way | Context at the start (tired, stress, negative mood, energetic), intensity, conscientiousness and neuroticism |
-
-- **Review.** Move and drop are logits against keep, with base probabilities 0.06 / 0.04 on a typical day. A moved task goes to the first feasible slot from the next day on, within `move_window_days` (7), at most `max_moves_per_task` (1) times. Tasks that start before the review time are not reviewed.
-- **Progress.** A started task is finished with base probability 0.92. A task that is not finished stops after a uniform 25–85% of its duration (`stop_fraction`); the rest of the slot stays free.
-- **Poisson interruptions** are off (`triggers.rate_per_hour: 0.0`), because the progress stage now produces partial execution. A rate > 0 adds them back as in version 2.
-
-The values and their status are listed in [v3/README.md](v3/README.md), section *New parameters*.
-
-### 14.3 Execution states
-
-Every planned task ends in one state:
-
-| State | Meaning |
-|---|---|
-| completed | Executed in full (possibly after a move or a postponement) |
-| partial | Started, but stopped part-way |
-| rejected | Dropped at the review |
-| missed | Skipped at the planned time, or a postponement without a free slot |
-| replaced | Replaced at the planned time by another activity |
-
-Two flags record what happened on the way: *moved at review* and *postponed at start*.
-
-### 14.4 Output
-
-| File / sheet | Contents |
-|---|---|
-| `<calendar>_v3_simulation.xlsx` → **KPI summary**, **Replications** | Completion rate, share per state, share moved at review, share postponed at start, deviation, postponement delay, decision counts, with 95% CI |
-| → **Decisions (run 1)** | Every review, start and progress decision with day load, fill, active context and all probabilities |
-| → **Changes** | Every change in every replication, with stage, action, planned and new times, delay and days moved. The planned times are recorded before the task is cut |
-| → **Tasks (run 1)** | Every planned task with planned and executed hours, state and the two flags |
-| `<calendar>_v3_executed_run1.ics`, `<calendar>_v3_calendar_bench/` | Executed calendar and calendar-bench JSON; score them with section 12 |
-| `<calendar>_v3_stage_ablation.xlsx/.csv` | Contribution of each stage: execution only, + review, + progress, full v3 |
-
-### 14.5 Limitations of version 3
-
-- As in version 2, no parameter is fitted to data.
-- Tasks that start before the review time are not reviewed.
-- The review does not know the momentary context; a variant where the person anticipates their context is a natural extension.
-- An unfinished task leaves free time; it is not followed by a replacement activity.
-
----
-
-# Part D: Input calendars
-
-## 15. The calendar-bench population (`calendar_bench_population/`)
+## 14. The calendar-bench population (`calendar_bench_population/`)
 
 The folder holds the planned calendars of all 30 persons of the calendar-bench experiment `healthy_lifestyle_promotion`, 10 per persona, copied unchanged from calendar-bench's output. The person used for all results so far, `diligent_anxious_active_0000`, is one of them (its `.ics` is identical to `data/diligent_anxious_active_0000.ics`). Details of the files: [calendar_bench_population/README.md](calendar_bench_population/README.md).
 
@@ -562,12 +498,12 @@ Pass the calendar as the first argument:
 
 ```bash
 python src/simulation.py calendar_bench_population/ics/unemployed_family_caregiver_0005.ics
-python v3/src/run_simulation.py calendar_bench_population/ics/free_spirited_social_student_0003.ics
+python v2/src/run_simulation.py calendar_bench_population/ics/free_spirited_social_student_0003.ics
 ```
 
-- The persona is read from the person id, so the persona parameter set (version 1) or the persona traits (versions 2 and 3) follow automatically.
+- The persona is read from the person id, so the persona parameter set (version 1) or the persona traits (version 2) follow automatically.
 - Version 1 writes its output next to the `.ics`, inside `calendar_bench_population/ics/`. Those files are ignored by git. Keep the repository in a short path on Windows: the output path of version 1 must stay under 260 characters.
-- Versions 2 and 3 use the persona **mean** traits (`persona.trait_source: mean`), not the sampled values in `persons/<person_id>.json`.
+- Version 2 uses the persona **mean** traits (`persona.trait_source: mean`), not the sampled values in `persons/<person_id>.json`.
 - `sensitivity.py --health-method human_coach` (section 13.5) needs the human coach file of the person in `v2/data/scenario_solutions/human_coach/`. The files of all 30 persons are there (imported from calendar-bench commit `2c823c2` with `v2/tools/import_calendar_bench.py`).
 
 ### Scenario output of the other planning methods
@@ -577,5 +513,5 @@ The scenario definitions (`scenarios.yaml`: the weekly ramp of the Progressive H
 To run the whole population, loop over the folder, for example in PowerShell:
 
 ```powershell
-Get-ChildItem calendar_bench_population/ics/*.ics | ForEach-Object { python v3/src/run_simulation.py $_.FullName }
+Get-ChildItem calendar_bench_population/ics/*.ics | ForEach-Object { python v2/src/run_simulation.py $_.FullName }
 ```
