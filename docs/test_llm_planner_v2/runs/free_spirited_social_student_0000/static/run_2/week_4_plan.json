@@ -1,0 +1,60 @@
+{
+ "placements": [
+  {
+   "task": "W4T01",
+   "date": "2026-08-02",
+   "start": "10:00"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-08-02",
+   "start": "11:00"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-28",
+   "start": "17:40"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-07-30",
+   "start": "16:30"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-07-27",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T06",
+   "date": "2026-07-28",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-29",
+   "start": "13:00"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-08-01",
+   "start": "16:00"
+  },
+  {
+   "task": "W4T09",
+   "date": "2026-07-29",
+   "start": "12:20"
+  },
+  {
+   "task": "W4T10",
+   "date": "2026-07-30",
+   "start": "17:30"
+  },
+  {
+   "task": "W4T11",
+   "date": "2026-07-31",
+   "start": "12:20"
+  }
+ ],
+ "lessons": "No follow-through feedback yet, so these are assumptions: a social student likely completes tasks best around midday (capability window) for planning and writing, and in late afternoon physical or social opportunity windows for movement. Avoid early mornings, late evenings and rainy periods, spread tasks across days, and pair walks with social, outdoor-friendly times."
+}

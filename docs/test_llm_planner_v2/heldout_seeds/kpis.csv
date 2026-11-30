@@ -1,0 +1,193 @@
+person,variant,runs,kpi,mean,between_run_sd
+diligent_anxious_active_0000,human_coach,1,Health completion (all tasks),0.822560975609756,
+diligent_anxious_active_0000,human_coach,1,Health completion (weeks 2-8),0.8211038961038961,
+diligent_anxious_active_0000,human_coach,1,Base calendar completion,0.8827083333333334,
+diligent_anxious_active_0000,human_coach,1,Plan-execution deviation (h),139.117506966,
+diligent_anxious_active_0000,human_coach,1,week 1,0.8450000000000001,
+diligent_anxious_active_0000,human_coach,1,week 2,0.8107142857142856,
+diligent_anxious_active_0000,human_coach,1,week 3,0.8176470588235295,
+diligent_anxious_active_0000,human_coach,1,week 4,0.809090909090909,
+diligent_anxious_active_0000,human_coach,1,week 5,0.8333333333333333,
+diligent_anxious_active_0000,human_coach,1,week 6,0.8326923076923076,
+diligent_anxious_active_0000,human_coach,1,week 7,0.8272727272727272,
+diligent_anxious_active_0000,human_coach,1,week 8,0.8118421052631579,
+diligent_anxious_active_0000,static,3,Health completion (all tasks),0.8708333333333332,0.010425462279050573
+diligent_anxious_active_0000,static,3,Health completion (weeks 2-8),0.8713203463203464,0.011211097414355126
+diligent_anxious_active_0000,static,3,Base calendar completion,0.8630555555555555,0.0008355006538553482
+diligent_anxious_active_0000,static,3,Plan-execution deviation (h),132.7800882159676,3.024090090043623
+diligent_anxious_active_0000,static,3,week 1,0.8633333333333333,0.0028867513459481637
+diligent_anxious_active_0000,static,3,week 2,0.9142857142857143,0.015567496226930948
+diligent_anxious_active_0000,static,3,week 3,0.8803921568627452,0.008490445135141526
+diligent_anxious_active_0000,static,3,week 4,0.8636363636363636,0.02764892059226464
+diligent_anxious_active_0000,static,3,week 5,0.8433333333333334,0.006666666666666765
+diligent_anxious_active_0000,static,3,week 6,0.8711538461538462,0.008382497968347394
+diligent_anxious_active_0000,static,3,week 7,0.88989898989899,0.010313423159930397
+diligent_anxious_active_0000,static,3,week 8,0.8486842105263158,0.036487959536479056
+diligent_anxious_active_0000,learning,3,Health completion (all tasks),0.8862804878048781,0.004552800159472013
+diligent_anxious_active_0000,learning,3,Health completion (weeks 2-8),0.8877705627705628,0.005338252145081517
+diligent_anxious_active_0000,learning,3,Base calendar completion,0.8596180555555556,0.0009100932237556257
+diligent_anxious_active_0000,learning,3,Plan-execution deviation (h),136.69578331415278,0.6514330393799603
+diligent_anxious_active_0000,learning,3,week 1,0.8633333333333333,0.007637626158259716
+diligent_anxious_active_0000,learning,3,week 2,0.8988095238095237,0.02030800251099052
+diligent_anxious_active_0000,learning,3,week 3,0.8999999999999999,0.019286583895005985
+diligent_anxious_active_0000,learning,3,week 4,0.8833333333333334,0.011439143083743553
+diligent_anxious_active_0000,learning,3,week 5,0.8766666666666666,0.020275875100994115
+diligent_anxious_active_0000,learning,3,week 6,0.882051282051282,0.016012815380508746
+diligent_anxious_active_0000,learning,3,week 7,0.9171717171717173,0.015252190778324778
+diligent_anxious_active_0000,learning,3,week 8,0.862280701754386,0.013245323570650537
+diligent_anxious_active_0000,placebo,3,Health completion (all tasks),0.8679878048780488,0.007143521045036631
+diligent_anxious_active_0000,placebo,3,Health completion (weeks 2-8),0.869047619047619,0.007262380549700281
+diligent_anxious_active_0000,placebo,3,Base calendar completion,0.8643749999999999,0.005258095610051857
+diligent_anxious_active_0000,placebo,3,Plan-execution deviation (h),132.9735367327361,4.09161418623887
+diligent_anxious_active_0000,placebo,3,week 1,0.8516666666666667,0.007637626158259801
+diligent_anxious_active_0000,placebo,3,week 2,0.8857142857142857,0.015567496226930946
+diligent_anxious_active_0000,placebo,3,week 3,0.8754901960784314,0.016980890270283117
+diligent_anxious_active_0000,placebo,3,week 4,0.9,0.03181818181818197
+diligent_anxious_active_0000,placebo,3,week 5,0.8633333333333333,0.00666666666666671
+diligent_anxious_active_0000,placebo,3,week 6,0.8621794871794872,0.009679274917013748
+diligent_anxious_active_0000,placebo,3,week 7,0.8797979797979797,0.00612341194595057
+diligent_anxious_active_0000,placebo,3,week 8,0.8486842105263158,0.02294157338705617
+diligent_anxious_active_0000,learning_v1,1,Health completion (all tasks),0.8835365853658537,
+diligent_anxious_active_0000,learning_v1,1,Health completion (weeks 2-8),0.8853896103896103,
+diligent_anxious_active_0000,learning_v1,1,Base calendar completion,0.8620833333333333,
+diligent_anxious_active_0000,learning_v1,1,Plan-execution deviation (h),136.96602791223611,
+diligent_anxious_active_0000,learning_v1,1,week 1,0.8550000000000001,
+diligent_anxious_active_0000,learning_v1,1,week 2,0.8857142857142858,
+diligent_anxious_active_0000,learning_v1,1,week 3,0.8941176470588236,
+diligent_anxious_active_0000,learning_v1,1,week 4,0.9500000000000002,
+diligent_anxious_active_0000,learning_v1,1,week 5,0.8866666666666667,
+diligent_anxious_active_0000,learning_v1,1,week 6,0.8653846153846153,
+diligent_anxious_active_0000,learning_v1,1,week 7,0.9136363636363638,
+diligent_anxious_active_0000,learning_v1,1,week 8,0.8513157894736842,
+free_spirited_social_student_0000,human_coach,1,Health completion (all tasks),0.8030864197530866,
+free_spirited_social_student_0000,human_coach,1,Health completion (weeks 2-8),0.8032894736842107,
+free_spirited_social_student_0000,human_coach,1,Base calendar completion,0.8268008474576272,
+free_spirited_social_student_0000,human_coach,1,Plan-execution deviation (h),236.1764799134305,
+free_spirited_social_student_0000,human_coach,1,week 1,0.8,
+free_spirited_social_student_0000,human_coach,1,week 2,0.8642857142857144,
+free_spirited_social_student_0000,human_coach,1,week 3,0.7970588235294117,
+free_spirited_social_student_0000,human_coach,1,week 4,0.8,
+free_spirited_social_student_0000,human_coach,1,week 5,0.7678571428571429,
+free_spirited_social_student_0000,human_coach,1,week 6,0.8307692307692308,
+free_spirited_social_student_0000,human_coach,1,week 7,0.7720588235294118,
+free_spirited_social_student_0000,human_coach,1,week 8,0.8069444444444445,
+free_spirited_social_student_0000,static,3,Health completion (all tasks),0.8468106995884774,0.00997411933178293
+free_spirited_social_student_0000,static,3,Health completion (weeks 2-8),0.8487938596491228,0.010257322340074095
+free_spirited_social_student_0000,static,3,Base calendar completion,0.7996468926553671,0.0021769862488416215
+free_spirited_social_student_0000,static,3,Plan-execution deviation (h),227.11528408707872,3.321412594455273
+free_spirited_social_student_0000,static,3,week 1,0.8166666666666668,0.017559422921421187
+free_spirited_social_student_0000,static,3,week 2,0.8904761904761903,0.0125424449438722
+free_spirited_social_student_0000,static,3,week 3,0.8431372549019608,0.01890911913920197
+free_spirited_social_student_0000,static,3,week 4,0.8606060606060607,0.015963111746746538
+free_spirited_social_student_0000,static,3,week 5,0.8154761904761904,0.01966989481173617
+free_spirited_social_student_0000,static,3,week 6,0.8506410256410257,0.023103617039666714
+free_spirited_social_student_0000,static,3,week 7,0.8529411764705882,0.018426417773737738
+free_spirited_social_student_0000,static,3,week 8,0.8393518518518519,0.020894970548882848
+free_spirited_social_student_0000,learning,3,Health completion (all tasks),0.8472222222222223,0.001927468518024282
+free_spirited_social_student_0000,learning,3,Health completion (weeks 2-8),0.8487938596491228,0.003608439182435126
+free_spirited_social_student_0000,learning,3,Base calendar completion,0.80625,0.0047326923524764015
+free_spirited_social_student_0000,learning,3,Plan-execution deviation (h),235.45839071841203,0.8803431348932886
+free_spirited_social_student_0000,learning,3,week 1,0.8233333333333334,0.023629078131263002
+free_spirited_social_student_0000,learning,3,week 2,0.8488095238095238,0.017617438793986497
+free_spirited_social_student_0000,learning,3,week 3,0.8441176470588235,0.005882352941176505
+free_spirited_social_student_0000,learning,3,week 4,0.8696969696969696,0.006943296507508857
+free_spirited_social_student_0000,learning,3,week 5,0.8285714285714287,0.039769745448785886
+free_spirited_social_student_0000,learning,3,week 6,0.8506410256410256,0.021182963643408017
+free_spirited_social_student_0000,learning,3,week 7,0.8480392156862745,0.009339489648655741
+free_spirited_social_student_0000,learning,3,week 8,0.851851851851852,0.00848625128695535
+free_spirited_social_student_0000,placebo,3,Health completion (all tasks),0.8445473251028807,0.005609590897208178
+free_spirited_social_student_0000,placebo,3,Health completion (weeks 2-8),0.8451754385964912,0.005905803951532997
+free_spirited_social_student_0000,placebo,3,Base calendar completion,0.8048728813559322,0.0005605405320053216
+free_spirited_social_student_0000,placebo,3,Plan-execution deviation (h),232.78976790707873,3.824273206939459
+free_spirited_social_student_0000,placebo,3,week 1,0.8350000000000001,0.00500000000000006
+free_spirited_social_student_0000,placebo,3,week 2,0.8678571428571429,0.0071428571428571175
+free_spirited_social_student_0000,placebo,3,week 3,0.8166666666666665,0.02826183393215604
+free_spirited_social_student_0000,placebo,3,week 4,0.8681818181818182,0.01574591643244444
+free_spirited_social_student_0000,placebo,3,week 5,0.8083333333333335,0.017975796274454205
+free_spirited_social_student_0000,placebo,3,week 6,0.858974358974359,0.007772022854475713
+free_spirited_social_student_0000,placebo,3,week 7,0.8500000000000001,0.012564711390172846
+free_spirited_social_student_0000,placebo,3,week 8,0.8425925925925927,0.019853501520732925
+free_spirited_social_student_0000,learning_v1,1,Health completion (all tasks),0.8339506172839505,
+free_spirited_social_student_0000,learning_v1,1,Health completion (weeks 2-8),0.8335526315789474,
+free_spirited_social_student_0000,learning_v1,1,Base calendar completion,0.8118644067796611,
+free_spirited_social_student_0000,learning_v1,1,Plan-execution deviation (h),234.82132103112502,
+free_spirited_social_student_0000,learning_v1,1,week 1,0.8400000000000001,
+free_spirited_social_student_0000,learning_v1,1,week 2,0.8428571428571429,
+free_spirited_social_student_0000,learning_v1,1,week 3,0.8323529411764706,
+free_spirited_social_student_0000,learning_v1,1,week 4,0.8363636363636363,
+free_spirited_social_student_0000,learning_v1,1,week 5,0.8071428571428572,
+free_spirited_social_student_0000,learning_v1,1,week 6,0.8365384615384615,
+free_spirited_social_student_0000,learning_v1,1,week 7,0.8470588235294118,
+free_spirited_social_student_0000,learning_v1,1,week 8,0.8250000000000002,
+unemployed_family_caregiver_0000,human_coach,1,Health completion (all tasks),0.8205696202531645,
+unemployed_family_caregiver_0000,human_coach,1,Health completion (weeks 2-8),0.8226351351351351,
+unemployed_family_caregiver_0000,human_coach,1,Base calendar completion,0.7373263888888888,
+unemployed_family_caregiver_0000,human_coach,1,Plan-execution deviation (h),282.8441878291944,
+unemployed_family_caregiver_0000,human_coach,1,week 1,0.7899999999999998,
+unemployed_family_caregiver_0000,human_coach,1,week 2,0.8357142857142857,
+unemployed_family_caregiver_0000,human_coach,1,week 3,0.8472222222222223,
+unemployed_family_caregiver_0000,human_coach,1,week 4,0.7375,
+unemployed_family_caregiver_0000,human_coach,1,week 5,0.8230769230769232,
+unemployed_family_caregiver_0000,human_coach,1,week 6,0.8403846153846155,
+unemployed_family_caregiver_0000,human_coach,1,week 7,0.818181818181818,
+unemployed_family_caregiver_0000,human_coach,1,week 8,0.8152777777777779,
+unemployed_family_caregiver_0000,static,3,Health completion (all tasks),0.8575949367088608,0.00669810458497362
+unemployed_family_caregiver_0000,static,3,Health completion (weeks 2-8),0.8593468468468468,0.006793257266601736
+unemployed_family_caregiver_0000,static,3,Base calendar completion,0.7280960648148147,0.002723445049662176
+unemployed_family_caregiver_0000,static,3,Plan-execution deviation (h),284.62886320559727,3.0104356193619326
+unemployed_family_caregiver_0000,static,3,week 1,0.8316666666666667,0.010408329997330717
+unemployed_family_caregiver_0000,static,3,week 2,0.8630952380952381,0.02508488988774475
+unemployed_family_caregiver_0000,static,3,week 3,0.887962962962963,0.01951046991269041
+unemployed_family_caregiver_0000,static,3,week 4,0.85,0.01874999999999999
+unemployed_family_caregiver_0000,static,3,week 5,0.8679487179487181,0.01776462366737304
+unemployed_family_caregiver_0000,static,3,week 6,0.8673076923076923,0.006933752452815278
+unemployed_family_caregiver_0000,static,3,week 7,0.8393939393939394,0.011439143083743707
+unemployed_family_caregiver_0000,static,3,week 8,0.8550925925925927,0.009453971229936204
+unemployed_family_caregiver_0000,learning,3,Health completion (all tasks),0.8624472573839661,0.010401400178548282
+unemployed_family_caregiver_0000,learning,3,Health completion (weeks 2-8),0.8630630630630631,0.010381759138734953
+unemployed_family_caregiver_0000,learning,3,Base calendar completion,0.7286168981481481,0.0019839073745859383
+unemployed_family_caregiver_0000,learning,3,Plan-execution deviation (h),287.3294656394769,0.7795570041749227
+unemployed_family_caregiver_0000,learning,3,week 1,0.8533333333333334,0.011547005383792462
+unemployed_family_caregiver_0000,learning,3,week 2,0.8666666666666667,0.0135212103471435
+unemployed_family_caregiver_0000,learning,3,week 3,0.887962962962963,0.020848759720736538
+unemployed_family_caregiver_0000,learning,3,week 4,0.8354166666666667,0.04854658415721268
+unemployed_family_caregiver_0000,learning,3,week 5,0.8397435897435898,0.04747053482454774
+unemployed_family_caregiver_0000,learning,3,week 6,0.8769230769230769,0.008382497968347445
+unemployed_family_caregiver_0000,learning,3,week 7,0.8525252525252526,0.005321037248915485
+unemployed_family_caregiver_0000,learning,3,week 8,0.8634259259259259,0.010047469636208681
+unemployed_family_caregiver_0000,placebo,3,Health completion (all tasks),0.8624472573839664,0.009335889998597241
+unemployed_family_caregiver_0000,placebo,3,Health completion (weeks 2-8),0.8646396396396395,0.00996669337688071
+unemployed_family_caregiver_0000,placebo,3,Base calendar completion,0.7320023148148148,0.0035178569446868684
+unemployed_family_caregiver_0000,placebo,3,Plan-execution deviation (h),286.8273052465185,0.24933892898551482
+unemployed_family_caregiver_0000,placebo,3,week 1,0.8300000000000001,1.5700924586837752e-16
+unemployed_family_caregiver_0000,placebo,3,week 2,0.8583333333333334,0.017617438793986445
+unemployed_family_caregiver_0000,placebo,3,week 3,0.8731481481481481,0.008929306260178653
+unemployed_family_caregiver_0000,placebo,3,week 4,0.8916666666666666,0.013010412496663347
+unemployed_family_caregiver_0000,placebo,3,week 5,0.8794871794871795,0.029874821019823253
+unemployed_family_caregiver_0000,placebo,3,week 6,0.8576923076923076,0.017307692307692357
+unemployed_family_caregiver_0000,placebo,3,week 7,0.8414141414141415,0.005321037248915533
+unemployed_family_caregiver_0000,placebo,3,week 8,0.8777777777777778,0.01868558895426896
+unemployed_family_caregiver_0000,learning_v1,1,Health completion (all tasks),0.8639240506329114,
+unemployed_family_caregiver_0000,learning_v1,1,Health completion (weeks 2-8),0.8648648648648649,
+unemployed_family_caregiver_0000,learning_v1,1,Base calendar completion,0.7318576388888889,
+unemployed_family_caregiver_0000,learning_v1,1,Plan-execution deviation (h),293.46659159952776,
+unemployed_family_caregiver_0000,learning_v1,1,week 1,0.85,
+unemployed_family_caregiver_0000,learning_v1,1,week 2,0.8535714285714284,
+unemployed_family_caregiver_0000,learning_v1,1,week 3,0.8861111111111111,
+unemployed_family_caregiver_0000,learning_v1,1,week 4,0.8625,
+unemployed_family_caregiver_0000,learning_v1,1,week 5,0.8576923076923076,
+unemployed_family_caregiver_0000,learning_v1,1,week 6,0.8519230769230768,
+unemployed_family_caregiver_0000,learning_v1,1,week 7,0.8651515151515152,
+unemployed_family_caregiver_0000,learning_v1,1,week 8,0.8708333333333332,
+diligent_anxious_active_0000,static,3,Placements valid,0.9471544715447154,
+diligent_anxious_active_0000,learning,3,Placements valid,0.9207317073170732,
+diligent_anxious_active_0000,placebo,3,Placements valid,0.975609756097561,
+diligent_anxious_active_0000,learning_v1,1,Placements valid,0.9085365853658537,
+free_spirited_social_student_0000,static,3,Placements valid,0.9979423868312757,
+free_spirited_social_student_0000,learning,3,Placements valid,0.9938271604938271,
+free_spirited_social_student_0000,placebo,3,Placements valid,0.9917695473251029,
+free_spirited_social_student_0000,learning_v1,1,Placements valid,0.9444444444444444,
+unemployed_family_caregiver_0000,static,3,Placements valid,0.9388185654008439,
+unemployed_family_caregiver_0000,learning,3,Placements valid,0.9514767932489452,
+unemployed_family_caregiver_0000,placebo,3,Placements valid,0.9367088607594937,
+unemployed_family_caregiver_0000,learning_v1,1,Placements valid,0.9050632911392406,

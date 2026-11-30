@@ -1,0 +1,45 @@
+{
+ "placements": [
+  {
+   "task": "W4T04",
+   "date": "2026-07-27",
+   "start": "09:10"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-27",
+   "start": "11:30"
+  },
+  {
+   "task": "W4T06",
+   "date": "2026-07-27",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T01",
+   "date": "2026-07-28",
+   "start": "11:30"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-07-28",
+   "start": "12:30"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-29",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-31",
+   "start": "12:50"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-07-31",
+   "start": "18:40"
+  }
+ ],
+ "lessons": "No follow-through data yet. Assumptions: with children and busy days, this person is likelier to act in free windows around late morning and midday, when sensors show psychological capability and physical opportunity. Planning tasks go there. Cardio goes in Monday's morning opportunity window, dry and free. Spread tasks across days to avoid overload, plan early in the week, and avoid late evenings and rainy slots."
+}

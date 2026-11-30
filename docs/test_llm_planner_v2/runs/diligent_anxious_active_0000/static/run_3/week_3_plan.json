@@ -1,0 +1,90 @@
+{
+ "placements": [
+  {
+   "task": "W3T01",
+   "date": "2026-07-21",
+   "start": "12:40"
+  },
+  {
+   "task": "W3T02",
+   "date": "2026-07-24",
+   "start": "13:00"
+  },
+  {
+   "task": "W3T03",
+   "date": "2026-07-26",
+   "start": "12:00"
+  },
+  {
+   "task": "W3T04",
+   "date": "2026-07-22",
+   "start": "06:30"
+  },
+  {
+   "task": "W3T05",
+   "date": "2026-07-26",
+   "start": "12:20"
+  },
+  {
+   "task": "W3T06",
+   "date": "2026-07-23",
+   "start": "06:30"
+  },
+  {
+   "task": "W3T07",
+   "date": "2026-07-20",
+   "start": "06:40"
+  },
+  {
+   "task": "W3T08",
+   "date": "2026-07-23",
+   "start": "12:50"
+  },
+  {
+   "task": "W3T09",
+   "date": "2026-07-24",
+   "start": "06:10"
+  },
+  {
+   "task": "W3T10",
+   "date": "2026-07-21",
+   "start": "07:10"
+  },
+  {
+   "task": "W3T11",
+   "date": "2026-07-22",
+   "start": "12:40"
+  },
+  {
+   "task": "W3T12",
+   "date": "2026-07-20",
+   "start": "18:00"
+  },
+  {
+   "task": "W3T13",
+   "date": "2026-07-26",
+   "start": "13:00"
+  },
+  {
+   "task": "W3T14",
+   "date": "2026-07-21",
+   "start": "07:40"
+  },
+  {
+   "task": "W3T15",
+   "date": "2026-07-25",
+   "start": "10:00"
+  },
+  {
+   "task": "W3T16",
+   "date": "2026-07-20",
+   "start": "07:00"
+  },
+  {
+   "task": "W3T17",
+   "date": "2026-07-26",
+   "start": "14:00"
+  }
+ ],
+ "lessons": "No follow-through feedback yet, so these are assumptions from context: morning intention windows (about 06:30-07:30) suit planning and reflective tasks. Early-afternoon psychological capability suits mental tasks. Avoid 12:00-12:30 low self-efficacy, 17:30 low-intention slots and late evenings. Place physical tasks during physical opportunity, outside rain. Weekends offer more room for longer tasks. Spread tasks across days to avoid overload."
+}

@@ -1,0 +1,70 @@
+{
+ "placements": [
+  {
+   "task": "W5T01",
+   "date": "2026-08-04",
+   "start": "21:00"
+  },
+  {
+   "task": "W5T02",
+   "date": "2026-08-04",
+   "start": "18:40"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-09",
+   "start": "17:30"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-03",
+   "start": "14:30"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-03",
+   "start": "18:40"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-06",
+   "start": "13:10"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-05",
+   "start": "18:40"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-04",
+   "start": "12:50"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-07",
+   "start": "17:30"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-08",
+   "start": "18:40"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-05",
+   "start": "12:00"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-07",
+   "start": "12:40"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-06",
+   "start": "12:50"
+  }
+ ],
+ "lessons": "Completion is steady (about 85%) across time of day, weekdays, weekends and heavy days; week 4 ranged 16-18/20, so differences are likely noise. Midday capability and physical-opportunity windows remain reliable, as do early-evening habit slots. Place demanding movement in outdoor, habit or social evening windows, planning at midday or early afternoon before dependent tasks, and spread tasks across days. Still untested: how intensity 3 and long tasks affect follow-through."
+}

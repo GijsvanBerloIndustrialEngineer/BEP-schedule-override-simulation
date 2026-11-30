@@ -1,0 +1,185 @@
+{
+ "placements": [
+  {
+   "task": "W8T33",
+   "date": "2026-08-24",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T23",
+   "date": "2026-08-24",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T17",
+   "date": "2026-08-24",
+   "start": "14:30"
+  },
+  {
+   "task": "W8T22",
+   "date": "2026-08-25",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T27",
+   "date": "2026-08-25",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T04",
+   "date": "2026-08-25",
+   "start": "17:10"
+  },
+  {
+   "task": "W8T30",
+   "date": "2026-08-26",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T10",
+   "date": "2026-08-26",
+   "start": "13:10"
+  },
+  {
+   "task": "W8T07",
+   "date": "2026-08-26",
+   "start": "14:10"
+  },
+  {
+   "task": "W8T26",
+   "date": "2026-08-27",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T03",
+   "date": "2026-08-27",
+   "start": "12:50"
+  },
+  {
+   "task": "W8T31",
+   "date": "2026-08-27",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T19",
+   "date": "2026-08-27",
+   "start": "14:40"
+  },
+  {
+   "task": "W8T35",
+   "date": "2026-08-28",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T13",
+   "date": "2026-08-28",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T29",
+   "date": "2026-08-28",
+   "start": "14:30"
+  },
+  {
+   "task": "W8T21",
+   "date": "2026-08-29",
+   "start": "10:00"
+  },
+  {
+   "task": "W8T34",
+   "date": "2026-08-29",
+   "start": "15:10"
+  },
+  {
+   "task": "W8T25",
+   "date": "2026-08-29",
+   "start": "16:40"
+  },
+  {
+   "task": "W8T32",
+   "date": "2026-08-30",
+   "start": "10:20"
+  },
+  {
+   "task": "W8T28",
+   "date": "2026-08-30",
+   "start": "11:10"
+  },
+  {
+   "task": "W8T09",
+   "date": "2026-08-30",
+   "start": "12:00"
+  },
+  {
+   "task": "W8T01",
+   "date": "2026-08-26",
+   "start": "16:30"
+  },
+  {
+   "task": "W8T02",
+   "date": "2026-08-25",
+   "start": "13:00"
+  },
+  {
+   "task": "W8T05",
+   "date": "2026-08-27",
+   "start": "17:30"
+  },
+  {
+   "task": "W8T06",
+   "date": "2026-08-24",
+   "start": "15:00"
+  },
+  {
+   "task": "W8T08",
+   "date": "2026-08-25",
+   "start": "15:40"
+  },
+  {
+   "task": "W8T11",
+   "date": "2026-08-27",
+   "start": "21:30"
+  },
+  {
+   "task": "W8T12",
+   "date": "2026-08-26",
+   "start": "12:00"
+  },
+  {
+   "task": "W8T14",
+   "date": "2026-08-24",
+   "start": "16:30"
+  },
+  {
+   "task": "W8T15",
+   "date": "2026-08-30",
+   "start": "21:10"
+  },
+  {
+   "task": "W8T16",
+   "date": "2026-08-24",
+   "start": "21:00"
+  },
+  {
+   "task": "W8T18",
+   "date": "2026-08-28",
+   "start": "12:00"
+  },
+  {
+   "task": "W8T20",
+   "date": "2026-08-30",
+   "start": "17:40"
+  },
+  {
+   "task": "W8T24",
+   "date": "2026-08-25",
+   "start": "20:30"
+  },
+  {
+   "task": "W8T36",
+   "date": "2026-08-30",
+   "start": "12:30"
+  }
+ ],
+ "lessons": "No follow-through history was provided, so these are assumptions: this student is likelier to act around midday and early afternoon than early morning. Longer activity fits midday or Saturday afternoon, social tasks fit social-opportunity slots, reflective tasks fit the 12:00-14:00 capability window, and routine tasks fit the 17:30 habit slot or evening. Workouts and demanding tasks are spread across the week to avoid overload."
+}

@@ -1,0 +1,90 @@
+{
+ "placements": [
+  {
+   "task": "W3T01",
+   "date": "2026-07-20",
+   "start": "15:00"
+  },
+  {
+   "task": "W3T04",
+   "date": "2026-07-20",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T15",
+   "date": "2026-07-20",
+   "start": "12:30"
+  },
+  {
+   "task": "W3T09",
+   "date": "2026-07-21",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T12",
+   "date": "2026-07-21",
+   "start": "13:00"
+  },
+  {
+   "task": "W3T16",
+   "date": "2026-07-22",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T11",
+   "date": "2026-07-22",
+   "start": "13:00"
+  },
+  {
+   "task": "W3T06",
+   "date": "2026-07-22",
+   "start": "14:00"
+  },
+  {
+   "task": "W3T08",
+   "date": "2026-07-23",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T07",
+   "date": "2026-07-23",
+   "start": "15:00"
+  },
+  {
+   "task": "W3T02",
+   "date": "2026-07-23",
+   "start": "14:00"
+  },
+  {
+   "task": "W3T14",
+   "date": "2026-07-24",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T17",
+   "date": "2026-07-24",
+   "start": "14:00"
+  },
+  {
+   "task": "W3T13",
+   "date": "2026-07-25",
+   "start": "10:30"
+  },
+  {
+   "task": "W3T03",
+   "date": "2026-07-25",
+   "start": "15:30"
+  },
+  {
+   "task": "W3T10",
+   "date": "2026-07-26",
+   "start": "10:30"
+  },
+  {
+   "task": "W3T05",
+   "date": "2026-07-26",
+   "start": "12:30"
+  }
+ ],
+ "lessons": "Weeks 1-2: midday and early afternoon placements succeed most (about 90%); 12:10-12:30 with capability and physical opportunity scored 80-100%. Early mornings (07:00, 70%) are weakest. Weekends are slightly lower, so only a few tasks go there, late morning or mid-afternoon. Planning and light tasks do very well on weekdays. Active tasks are spread across separate days in midday slots; evenings are avoided as social and often rainy."
+}

@@ -1,0 +1,70 @@
+{
+ "placements": [
+  {
+   "task": "W5T01",
+   "date": "2026-08-03",
+   "start": "19:00"
+  },
+  {
+   "task": "W5T02",
+   "date": "2026-08-04",
+   "start": "18:40"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-06",
+   "start": "17:40"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-04",
+   "start": "12:50"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-05",
+   "start": "13:30"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-06",
+   "start": "13:30"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-08",
+   "start": "14:10"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-03",
+   "start": "14:30"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-07",
+   "start": "12:40"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-08",
+   "start": "12:50"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-03",
+   "start": "12:00"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-05",
+   "start": "12:00"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-06",
+   "start": "12:50"
+  }
+ ],
+ "lessons": "Follow-through stays high (about 85%) across load, weekday and time of day. Midday slots with psychological capability or physical opportunity work best, especially for planning, writing and social tasks (often 17-20/20). Early-afternoon cardio was weakest (13/20, without supportive context), as was morning cardio earlier, so exertion needs spreading across days. Early-evening habitual slots suit dinner and routine tasks; late low-opportunity evenings are avoided. Long cooking goes in the only sufficiently large early-evening window, after meal planning."
+}

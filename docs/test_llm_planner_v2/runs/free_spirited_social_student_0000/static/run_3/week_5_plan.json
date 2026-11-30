@@ -1,0 +1,75 @@
+{
+ "placements": [
+  {
+   "task": "W5T01",
+   "date": "2026-08-03",
+   "start": "21:30"
+  },
+  {
+   "task": "W5T02",
+   "date": "2026-08-09",
+   "start": "10:10"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-05",
+   "start": "17:30"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-06",
+   "start": "21:00"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-09",
+   "start": "08:30"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-08",
+   "start": "10:00"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-04",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-07",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-08",
+   "start": "15:10"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-05",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-06",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-03",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-03",
+   "start": "12:40"
+  },
+  {
+   "task": "W5T14",
+   "date": "2026-08-07",
+   "start": "13:00"
+  }
+ ],
+ "lessons": "No follow-through feedback yet, so these are assumptions: midday breaks (12:00-14:00) combine free time, physical opportunity and psychological capability, so they suit workouts and short planning tasks. Weekend daytime suits longer chores and cooking. Busy weekdays and early mornings are likely harder for a student. Workouts are spaced apart (Tuesday, Friday), with walking on Saturday in dry afternoon time. Evening routines go alongside activities."
+}

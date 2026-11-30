@@ -1,0 +1,75 @@
+{
+ "placements": [
+  {
+   "task": "W5T01",
+   "date": "2026-08-03",
+   "start": "21:30"
+  },
+  {
+   "task": "W5T02",
+   "date": "2026-08-09",
+   "start": "10:00"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-04",
+   "start": "17:30"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-05",
+   "start": "20:30"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-08",
+   "start": "10:30"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-08",
+   "start": "15:10"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-04",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-06",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-07",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-05",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-05",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-03",
+   "start": "12:20"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-03",
+   "start": "14:10"
+  },
+  {
+   "task": "W5T14",
+   "date": "2026-08-06",
+   "start": "12:20"
+  }
+ ],
+ "lessons": "No follow-through feedback is available, so these are assumptions: this student likely follows through best in midday and early-afternoon gaps, not early mornings or tiny evening slots. Workouts are spaced (Tue, Thu) with a walk Friday. Reflective tasks sit in 12:00-14:00 capability windows. Meal planning (Saturday) precedes batch cooking (Sunday). Tasks are spread to avoid overload."
+}

@@ -1,0 +1,17 @@
+{"placements": [
+{"task": "W2T01", "date": "2026-07-14", "start": "12:10"},
+{"task": "W2T02", "date": "2026-07-16", "start": "12:10"},
+{"task": "W2T03", "date": "2026-07-19", "start": "10:00"},
+{"task": "W2T04", "date": "2026-07-13", "start": "07:00"},
+{"task": "W2T05", "date": "2026-07-15", "start": "12:10"},
+{"task": "W2T06", "date": "2026-07-17", "start": "12:10"},
+{"task": "W2T07", "date": "2026-07-14", "start": "13:00"},
+{"task": "W2T08", "date": "2026-07-14", "start": "12:40"},
+{"task": "W2T09", "date": "2026-07-15", "start": "13:00"},
+{"task": "W2T10", "date": "2026-07-13", "start": "12:50"},
+{"task": "W2T11", "date": "2026-07-18", "start": "10:00"},
+{"task": "W2T12", "date": "2026-07-18", "start": "10:40"},
+{"task": "W2T13", "date": "2026-07-13", "start": "12:10"},
+{"task": "W2T14", "date": "2026-07-16", "start": "13:00"}
+],
+"lessons": "Low-effort tasks done at lunch windows (12:00-13:30) and weekend mornings with long free windows had the highest completion (about 89% in every slice). Time of day and day load barely matter, so I spread tasks across days, avoid social evenings, and keep standalone tasks in long free windows. Context windows (physical opportunity, psychological capability) looked slightly positive, so I use them when possible."}

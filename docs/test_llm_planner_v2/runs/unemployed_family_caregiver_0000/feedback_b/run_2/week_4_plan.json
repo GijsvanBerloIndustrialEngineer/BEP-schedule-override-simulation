@@ -1,0 +1,45 @@
+{
+ "placements": [
+  {
+   "task": "W4T01",
+   "date": "2026-07-27",
+   "start": "12:40"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-28",
+   "start": "11:30"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-29",
+   "start": "18:40"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-07-31",
+   "start": "12:50"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-08-01",
+   "start": "18:00"
+  },
+  {
+   "task": "W4T06",
+   "date": "2026-07-30",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-27",
+   "start": "19:00"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-07-28",
+   "start": "17:40"
+  }
+ ],
+ "lessons": "Completion stays high (about 80-90%) across times of day, weekdays and heavy days. Habitual early-evening slots now look as good as or better than midday (week 3: 17-18/20; overall 89%), especially for routine, planning and social tasks. Midday capability and physical-opportunity windows remain reliable for planning and movement. Weekend completion is slightly lower (81%), so favour weekdays. Differences are small and may be noise. Keep tasks spread across days, avoid late low-opportunity slots, and keep testing evening social and habit contexts."
+}

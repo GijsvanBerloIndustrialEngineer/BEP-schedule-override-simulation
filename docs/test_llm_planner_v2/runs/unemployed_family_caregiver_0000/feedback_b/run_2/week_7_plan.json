@@ -1,0 +1,170 @@
+{
+ "placements": [
+  {
+   "task": "W7T31",
+   "date": "2026-08-18",
+   "start": "08:40"
+  },
+  {
+   "task": "W7T27",
+   "date": "2026-08-17",
+   "start": "18:40"
+  },
+  {
+   "task": "W7T28",
+   "date": "2026-08-19",
+   "start": "18:40"
+  },
+  {
+   "task": "W7T30",
+   "date": "2026-08-20",
+   "start": "18:40"
+  },
+  {
+   "task": "W7T33",
+   "date": "2026-08-21",
+   "start": "10:40"
+  },
+  {
+   "task": "W7T32",
+   "date": "2026-08-23",
+   "start": "07:50"
+  },
+  {
+   "task": "W7T29",
+   "date": "2026-08-22",
+   "start": "09:00"
+  },
+  {
+   "task": "W7T26",
+   "date": "2026-08-21",
+   "start": "14:20"
+  },
+  {
+   "task": "W7T09",
+   "date": "2026-08-18",
+   "start": "12:40"
+  },
+  {
+   "task": "W7T24",
+   "date": "2026-08-21",
+   "start": "18:40"
+  },
+  {
+   "task": "W7T22",
+   "date": "2026-08-18",
+   "start": "20:00"
+  },
+  {
+   "task": "W7T23",
+   "date": "2026-08-22",
+   "start": "11:30"
+  },
+  {
+   "task": "W7T25",
+   "date": "2026-08-17",
+   "start": "08:30"
+  },
+  {
+   "task": "W7T21",
+   "date": "2026-08-23",
+   "start": "12:00"
+  },
+  {
+   "task": "W7T05",
+   "date": "2026-08-18",
+   "start": "18:40"
+  },
+  {
+   "task": "W7T04",
+   "date": "2026-08-22",
+   "start": "18:40"
+  },
+  {
+   "task": "W7T14",
+   "date": "2026-08-17",
+   "start": "12:00"
+  },
+  {
+   "task": "W7T13",
+   "date": "2026-08-19",
+   "start": "12:00"
+  },
+  {
+   "task": "W7T10",
+   "date": "2026-08-22",
+   "start": "13:00"
+  },
+  {
+   "task": "W7T11",
+   "date": "2026-08-20",
+   "start": "11:50"
+  },
+  {
+   "task": "W7T19",
+   "date": "2026-08-21",
+   "start": "12:00"
+  },
+  {
+   "task": "W7T17",
+   "date": "2026-08-17",
+   "start": "10:20"
+  },
+  {
+   "task": "W7T01",
+   "date": "2026-08-19",
+   "start": "09:10"
+  },
+  {
+   "task": "W7T02",
+   "date": "2026-08-22",
+   "start": "17:30"
+  },
+  {
+   "task": "W7T07",
+   "date": "2026-08-18",
+   "start": "13:00"
+  },
+  {
+   "task": "W7T18",
+   "date": "2026-08-21",
+   "start": "17:40"
+  },
+  {
+   "task": "W7T06",
+   "date": "2026-08-20",
+   "start": "13:00"
+  },
+  {
+   "task": "W7T03",
+   "date": "2026-08-19",
+   "start": "12:30"
+  },
+  {
+   "task": "W7T08",
+   "date": "2026-08-17",
+   "start": "12:50"
+  },
+  {
+   "task": "W7T12",
+   "date": "2026-08-20",
+   "start": "12:20"
+  },
+  {
+   "task": "W7T16",
+   "date": "2026-08-23",
+   "start": "18:30"
+  },
+  {
+   "task": "W7T20",
+   "date": "2026-08-17",
+   "start": "18:10"
+  },
+  {
+   "task": "W7T15",
+   "date": "2026-08-20",
+   "start": "21:00"
+  }
+ ],
+ "lessons": "Completion stays around 85% across time, day type, load and intensity, so most differences are likely noise. Social, outdoor and habit slots in early evening, plus midday capability windows, are slightly more reliable (coffee chat and routine walk 20/20). Weaker: late-evening sleep timer, early-afternoon movement and message-a-contact without context (13-14/20). Keep outdoor activity in dry slots, put social tasks in social or capability windows, and spread long walks and cardio across days."
+}

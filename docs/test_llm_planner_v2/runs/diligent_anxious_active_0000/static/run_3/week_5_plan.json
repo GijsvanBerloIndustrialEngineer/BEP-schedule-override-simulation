@@ -1,0 +1,80 @@
+{
+ "placements": [
+  {
+   "task": "W5T01",
+   "date": "2026-08-09",
+   "start": "21:00"
+  },
+  {
+   "task": "W5T02",
+   "date": "2026-08-09",
+   "start": "15:30"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-04",
+   "start": "17:50"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-06",
+   "start": "20:30"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-09",
+   "start": "11:00"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-08",
+   "start": "09:00"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-03",
+   "start": "18:00"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-06",
+   "start": "07:40"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-04",
+   "start": "07:10"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-05",
+   "start": "06:20"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-08",
+   "start": "07:00"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-07",
+   "start": "18:10"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-04",
+   "start": "07:40"
+  },
+  {
+   "task": "W5T14",
+   "date": "2026-08-07",
+   "start": "07:00"
+  },
+  {
+   "task": "W5T15",
+   "date": "2026-08-06",
+   "start": "19:00"
+  }
+ ],
+ "lessons": "No follow-through history is given, so these are assumptions: this person is likelier to act in early mornings with stated intention, and in the habitual early-evening slot with physical opportunity. Avoid midday low self-efficacy, 17:30 intention-not-to-act moments, late evenings and rain for outdoor tasks. Spread workouts across the week and put long tasks on the less busy weekend."
+}
