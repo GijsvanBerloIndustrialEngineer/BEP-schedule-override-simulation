@@ -1,0 +1,17 @@
+{"placements": [
+{"task": "W2T01", "date": "2026-07-19", "start": "18:40"},
+{"task": "W2T02", "date": "2026-07-15", "start": "17:50"},
+{"task": "W2T03", "date": "2026-07-14", "start": "06:30"},
+{"task": "W2T04", "date": "2026-07-16", "start": "18:00"},
+{"task": "W2T05", "date": "2026-07-17", "start": "07:00"},
+{"task": "W2T06", "date": "2026-07-19", "start": "20:00"},
+{"task": "W2T07", "date": "2026-07-18", "start": "08:00"},
+{"task": "W2T08", "date": "2026-07-13", "start": "19:00"},
+{"task": "W2T09", "date": "2026-07-13", "start": "18:20"},
+{"task": "W2T10", "date": "2026-07-14", "start": "18:00"},
+{"task": "W2T11", "date": "2026-07-17", "start": "18:10"},
+{"task": "W2T12", "date": "2026-07-13", "start": "18:00"},
+{"task": "W2T13", "date": "2026-07-13", "start": "18:50"},
+{"task": "W2T14", "date": "2026-07-16", "start": "06:30"}
+],
+"lessons": "Evenings (17:30-19:00 habitual window, outdoor-suitable) had the highest completion (96%), mornings lower (81%) except where intention is observed around 06:30. Standalone and longer tasks go in the early-evening habitual window on dry days; light alongside tasks go in morning intention slots or evenings. Avoid midday (low self-efficacy), late evening after 21:30 and rainy slots."}

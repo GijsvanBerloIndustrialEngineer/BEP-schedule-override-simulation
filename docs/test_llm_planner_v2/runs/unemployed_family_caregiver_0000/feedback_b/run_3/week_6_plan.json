@@ -1,0 +1,135 @@
+{
+ "placements": [
+  {
+   "task": "W6T01",
+   "date": "2026-08-10",
+   "start": "12:00"
+  },
+  {
+   "task": "W6T04",
+   "date": "2026-08-11",
+   "start": "12:41"
+  },
+  {
+   "task": "W6T26",
+   "date": "2026-08-12",
+   "start": "12:50"
+  },
+  {
+   "task": "W6T14",
+   "date": "2026-08-16",
+   "start": "11:30"
+  },
+  {
+   "task": "W6T02",
+   "date": "2026-08-11",
+   "start": "17:30"
+  },
+  {
+   "task": "W6T03",
+   "date": "2026-08-13",
+   "start": "13:00"
+  },
+  {
+   "task": "W6T05",
+   "date": "2026-08-12",
+   "start": "13:40"
+  },
+  {
+   "task": "W6T09",
+   "date": "2026-08-10",
+   "start": "19:00"
+  },
+  {
+   "task": "W6T10",
+   "date": "2026-08-14",
+   "start": "12:30"
+  },
+  {
+   "task": "W6T13",
+   "date": "2026-08-13",
+   "start": "17:40"
+  },
+  {
+   "task": "W6T06",
+   "date": "2026-08-10",
+   "start": "12:50"
+  },
+  {
+   "task": "W6T07",
+   "date": "2026-08-12",
+   "start": "12:00"
+  },
+  {
+   "task": "W6T08",
+   "date": "2026-08-11",
+   "start": "12:00"
+  },
+  {
+   "task": "W6T11",
+   "date": "2026-08-13",
+   "start": "12:00"
+  },
+  {
+   "task": "W6T12",
+   "date": "2026-08-14",
+   "start": "11:30"
+  },
+  {
+   "task": "W6T20",
+   "date": "2026-08-13",
+   "start": "12:50"
+  },
+  {
+   "task": "W6T15",
+   "date": "2026-08-11",
+   "start": "09:20"
+  },
+  {
+   "task": "W6T16",
+   "date": "2026-08-15",
+   "start": "07:30"
+  },
+  {
+   "task": "W6T17",
+   "date": "2026-08-16",
+   "start": "12:00"
+  },
+  {
+   "task": "W6T21",
+   "date": "2026-08-10",
+   "start": "09:20"
+  },
+  {
+   "task": "W6T25",
+   "date": "2026-08-12",
+   "start": "09:20"
+  },
+  {
+   "task": "W6T18",
+   "date": "2026-08-13",
+   "start": "13:10"
+  },
+  {
+   "task": "W6T19",
+   "date": "2026-08-11",
+   "start": "09:20"
+  },
+  {
+   "task": "W6T22",
+   "date": "2026-08-14",
+   "start": "15:40"
+  },
+  {
+   "task": "W6T23",
+   "date": "2026-08-10",
+   "start": "18:40"
+  },
+  {
+   "task": "W6T24",
+   "date": "2026-08-16",
+   "start": "19:50"
+  }
+ ],
+ "lessons": "Follow-through stays high (about 85%) across load, weekday and time of day. Midday slots with psychological capability or physical opportunity work best for planning, writing and social tasks (often 17-20/20). Weekend and unsupported afternoon exertion was weakest (walk-run 11/20), so exercise goes mainly on weekdays, spread out, preferably in physical-opportunity windows. Early-evening dinner timing was moderate (13/20) on a heavy day. Late low-opportunity evenings are avoided unless only they fit long tasks."
+}

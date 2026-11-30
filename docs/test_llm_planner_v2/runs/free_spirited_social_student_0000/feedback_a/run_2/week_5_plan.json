@@ -1,0 +1,75 @@
+{
+ "placements": [
+  {
+   "task": "W5T02",
+   "date": "2026-08-09",
+   "start": "09:00"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-09",
+   "start": "07:59"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-04",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-05",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-07",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-08",
+   "start": "10:30"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-03",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-06",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-07",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-05",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T14",
+   "date": "2026-08-03",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T01",
+   "date": "2026-08-06",
+   "start": "21:30"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-04",
+   "start": "17:30"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-03",
+   "start": "20:30"
+  }
+ ],
+ "lessons": "Weekday midday and early-afternoon slots, especially with physical or psychological opportunity, remain most reliable (17-19/20). Weekend completion is lower (about 14-15/20 last week), so only errand-like tasks (cooking, meal planning, cleaning) go there. Higher-effort social tasks may be skipped, so schedule them at weekday midday. Spread workouts across separate weekdays, avoid rainy periods, and attach alongside tasks to natural moments (dinner, evening wind-down)."
+}

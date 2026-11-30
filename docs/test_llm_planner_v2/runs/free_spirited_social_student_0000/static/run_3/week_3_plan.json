@@ -1,0 +1,90 @@
+{
+ "placements": [
+  {
+   "task": "W3T04",
+   "date": "2026-07-20",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T15",
+   "date": "2026-07-20",
+   "start": "12:30"
+  },
+  {
+   "task": "W3T12",
+   "date": "2026-07-20",
+   "start": "19:30"
+  },
+  {
+   "task": "W3T09",
+   "date": "2026-07-21",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T11",
+   "date": "2026-07-21",
+   "start": "12:30"
+  },
+  {
+   "task": "W3T02",
+   "date": "2026-07-21",
+   "start": "14:00"
+  },
+  {
+   "task": "W3T14",
+   "date": "2026-07-22",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T01",
+   "date": "2026-07-22",
+   "start": "14:00"
+  },
+  {
+   "task": "W3T07",
+   "date": "2026-07-22",
+   "start": "17:40"
+  },
+  {
+   "task": "W3T10",
+   "date": "2026-07-23",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T06",
+   "date": "2026-07-23",
+   "start": "12:40"
+  },
+  {
+   "task": "W3T16",
+   "date": "2026-07-24",
+   "start": "12:10"
+  },
+  {
+   "task": "W3T08",
+   "date": "2026-07-24",
+   "start": "12:50"
+  },
+  {
+   "task": "W3T13",
+   "date": "2026-07-25",
+   "start": "15:40"
+  },
+  {
+   "task": "W3T17",
+   "date": "2026-07-26",
+   "start": "11:00"
+  },
+  {
+   "task": "W3T03",
+   "date": "2026-07-26",
+   "start": "11:20"
+  },
+  {
+   "task": "W3T05",
+   "date": "2026-07-26",
+   "start": "21:10"
+  }
+ ],
+ "lessons": "No follow-through history is provided, so these are assumptions: a busy, social student likely avoids early mornings and tight evening gaps. Midday breaks (12:00-14:00) with capability and physical opportunity suit most tasks. Social tasks fit social-opportunity times, the long walk fits Saturday afternoon, habit-linked small tasks fit around 17:30 or evenings, and spreading two to three tasks daily avoids overload."
+}

@@ -1,0 +1,45 @@
+{
+ "placements": [
+  {
+   "task": "W4T01",
+   "date": "2026-07-28",
+   "start": "11:30"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-27",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-31",
+   "start": "12:50"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-07-31",
+   "start": "13:20"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-07-31",
+   "start": "13:50"
+  },
+  {
+   "task": "W4T06",
+   "date": "2026-07-29",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-27",
+   "start": "12:50"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-07-30",
+   "start": "17:30"
+  }
+ ],
+ "lessons": "No follow-through feedback yet, so these are assumptions: midday slots overlapping psychological capability suit planning tasks, and physical opportunity windows (12:00-15:00) suit active tasks. Social tasks fit social-opportunity periods. Spread tasks across days to avoid overload, and avoid late evenings, rain for activity, and busy days like Sunday."
+}

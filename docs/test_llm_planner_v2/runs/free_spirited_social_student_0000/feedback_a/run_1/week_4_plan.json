@@ -1,0 +1,60 @@
+{
+ "placements": [
+  {
+   "task": "W4T06",
+   "date": "2026-07-27",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-27",
+   "start": "13:00"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-28",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-07-28",
+   "start": "12:40"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-07-29",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T09",
+   "date": "2026-07-29",
+   "start": "13:00"
+  },
+  {
+   "task": "W4T10",
+   "date": "2026-07-30",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T01",
+   "date": "2026-07-30",
+   "start": "12:30"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-31",
+   "start": "12:10"
+  },
+  {
+   "task": "W4T11",
+   "date": "2026-07-31",
+   "start": "12:40"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-07-31",
+   "start": "14:00"
+  }
+ ],
+ "lessons": "Weekday midday (12:10-13:00) is most reliable, especially with capability, social or physical opportunity (mostly 85-95%). Early afternoon also works well. Weekends underperform, particularly Saturday late-morning walks (55%) and Sunday tasks (70-75%), so this week keeps weekends free. Mornings and evenings are avoided. Planning and writing tasks succeed reliably; walks and active tasks do best in weekday midday slots, spread over separate days. Each day gets at most three light tasks."
+}

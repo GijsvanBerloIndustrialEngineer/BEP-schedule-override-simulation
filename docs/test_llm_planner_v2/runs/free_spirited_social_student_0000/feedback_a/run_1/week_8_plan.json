@@ -1,0 +1,185 @@
+{
+ "placements": [
+  {
+   "task": "W8T01",
+   "date": "2026-08-28",
+   "start": "14:40"
+  },
+  {
+   "task": "W8T02",
+   "date": "2026-08-24",
+   "start": "12:50"
+  },
+  {
+   "task": "W8T03",
+   "date": "2026-08-26",
+   "start": "14:40"
+  },
+  {
+   "task": "W8T04",
+   "date": "2026-08-25",
+   "start": "17:10"
+  },
+  {
+   "task": "W8T05",
+   "date": "2026-08-24",
+   "start": "17:30"
+  },
+  {
+   "task": "W8T06",
+   "date": "2026-08-25",
+   "start": "14:30"
+  },
+  {
+   "task": "W8T07",
+   "date": "2026-08-24",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T08",
+   "date": "2026-08-27",
+   "start": "13:20"
+  },
+  {
+   "task": "W8T09",
+   "date": "2026-08-25",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T10",
+   "date": "2026-08-28",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T11",
+   "date": "2026-08-28",
+   "start": "17:30"
+  },
+  {
+   "task": "W8T12",
+   "date": "2026-08-26",
+   "start": "13:00"
+  },
+  {
+   "task": "W8T13",
+   "date": "2026-08-24",
+   "start": "14:40"
+  },
+  {
+   "task": "W8T14",
+   "date": "2026-08-26",
+   "start": "12:50"
+  },
+  {
+   "task": "W8T15",
+   "date": "2026-08-26",
+   "start": "17:30"
+  },
+  {
+   "task": "W8T16",
+   "date": "2026-08-27",
+   "start": "17:30"
+  },
+  {
+   "task": "W8T17",
+   "date": "2026-08-27",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T18",
+   "date": "2026-08-27",
+   "start": "14:30"
+  },
+  {
+   "task": "W8T19",
+   "date": "2026-08-27",
+   "start": "14:20"
+  },
+  {
+   "task": "W8T20",
+   "date": "2026-08-25",
+   "start": "17:30"
+  },
+  {
+   "task": "W8T21",
+   "date": "2026-08-30",
+   "start": "10:00"
+  },
+  {
+   "task": "W8T22",
+   "date": "2026-08-27",
+   "start": "12:50"
+  },
+  {
+   "task": "W8T23",
+   "date": "2026-08-26",
+   "start": "14:00"
+  },
+  {
+   "task": "W8T24",
+   "date": "2026-08-24",
+   "start": "13:10"
+  },
+  {
+   "task": "W8T25",
+   "date": "2026-08-26",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T26",
+   "date": "2026-08-28",
+   "start": "06:50"
+  },
+  {
+   "task": "W8T27",
+   "date": "2026-08-24",
+   "start": "06:50"
+  },
+  {
+   "task": "W8T28",
+   "date": "2026-08-29",
+   "start": "10:30"
+  },
+  {
+   "task": "W8T29",
+   "date": "2026-08-24",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T30",
+   "date": "2026-08-25",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T31",
+   "date": "2026-08-24",
+   "start": "14:55"
+  },
+  {
+   "task": "W8T32",
+   "date": "2026-08-27",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T33",
+   "date": "2026-08-28",
+   "start": "12:10"
+  },
+  {
+   "task": "W8T34",
+   "date": "2026-08-30",
+   "start": "08:10"
+  },
+  {
+   "task": "W8T35",
+   "date": "2026-08-29",
+   "start": "15:10"
+  },
+  {
+   "task": "W8T36",
+   "date": "2026-08-25",
+   "start": "13:00"
+  }
+ ],
+ "lessons": "Weekday midday (12:10-13:30) and early afternoon are most reliable (about 85-95%). Evening-routine tasks at 17:30 work well. Mornings and weekends are weaker, especially cooking (veggie recipe at 06:50 only 55%), so one veggie recipe now tests Saturday late morning. Long step walks drop to 70-85% and use leftover long windows (weekend, Friday midday). Social tasks go in social windows where possible."
+}

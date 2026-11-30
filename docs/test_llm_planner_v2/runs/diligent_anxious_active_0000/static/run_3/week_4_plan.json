@@ -1,0 +1,60 @@
+{
+ "placements": [
+  {
+   "task": "W4T06",
+   "date": "2026-08-02",
+   "start": "10:10"
+  },
+  {
+   "task": "W4T10",
+   "date": "2026-08-01",
+   "start": "10:00"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-08-01",
+   "start": "08:00"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-27",
+   "start": "07:00"
+  },
+  {
+   "task": "W4T11",
+   "date": "2026-07-27",
+   "start": "06:40"
+  },
+  {
+   "task": "W4T09",
+   "date": "2026-07-28",
+   "start": "07:20"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-29",
+   "start": "06:30"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-07-31",
+   "start": "18:10"
+  },
+  {
+   "task": "W4T01",
+   "date": "2026-07-29",
+   "start": "17:50"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-08-02",
+   "start": "17:30"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-08-02",
+   "start": "17:00"
+  }
+ ],
+ "lessons": "No follow-through feedback yet, so these are assumptions. Mornings with stated intention (about 06:30-07:30) suit small planning and communication tasks. Longer or harder activity goes in weekend late-morning slots with physical opportunity and more free time. Avoid 12:00 low self-efficacy, the 17:30 intention-not-to-act window, rain, and late evenings with low opportunity. Social tasks go where social opportunity is observed."
+}

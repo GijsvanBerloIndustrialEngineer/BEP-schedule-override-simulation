@@ -1,0 +1,75 @@
+{
+ "placements": [
+  {
+   "task": "W5T01",
+   "date": "2026-08-04",
+   "start": "13:00"
+  },
+  {
+   "task": "W5T02",
+   "date": "2026-08-09",
+   "start": "10:00"
+  },
+  {
+   "task": "W5T03",
+   "date": "2026-08-06",
+   "start": "17:30"
+  },
+  {
+   "task": "W5T04",
+   "date": "2026-08-05",
+   "start": "13:00"
+  },
+  {
+   "task": "W5T05",
+   "date": "2026-08-04",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T06",
+   "date": "2026-08-07",
+   "start": "13:00"
+  },
+  {
+   "task": "W5T07",
+   "date": "2026-08-05",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T08",
+   "date": "2026-08-07",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T09",
+   "date": "2026-08-03",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T10",
+   "date": "2026-08-06",
+   "start": "12:10"
+  },
+  {
+   "task": "W5T11",
+   "date": "2026-08-06",
+   "start": "12:50"
+  },
+  {
+   "task": "W5T12",
+   "date": "2026-08-03",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T13",
+   "date": "2026-08-04",
+   "start": "14:00"
+  },
+  {
+   "task": "W5T14",
+   "date": "2026-08-05",
+   "start": "14:00"
+  }
+ ],
+ "lessons": "Weekday midday (12:10-13:00) remains most reliable (about 75-95%), especially with capability or physical opportunity. Early afternoon is good for short planning tasks, though a walk at 14:00 was often skipped (75%), so active tasks stay at midday on separate days. Weekends, mornings and evenings are weaker. The 120-minute batch cook only fits on the weekend, so it goes Sunday late morning. Dinner-related tasks sit at dinner time."
+}

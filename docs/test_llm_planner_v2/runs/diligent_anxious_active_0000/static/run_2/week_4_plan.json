@@ -1,0 +1,60 @@
+{
+ "placements": [
+  {
+   "task": "W4T08",
+   "date": "2026-08-02",
+   "start": "07:00"
+  },
+  {
+   "task": "W4T10",
+   "date": "2026-08-01",
+   "start": "10:00"
+  },
+  {
+   "task": "W4T06",
+   "date": "2026-08-02",
+   "start": "10:00"
+  },
+  {
+   "task": "W4T07",
+   "date": "2026-07-27",
+   "start": "07:00"
+  },
+  {
+   "task": "W4T11",
+   "date": "2026-07-28",
+   "start": "07:20"
+  },
+  {
+   "task": "W4T09",
+   "date": "2026-07-30",
+   "start": "07:20"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-29",
+   "start": "06:30"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-08-02",
+   "start": "17:30"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-08-01",
+   "start": "18:10"
+  },
+  {
+   "task": "W4T01",
+   "date": "2026-07-31",
+   "start": "07:00"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-29",
+   "start": "06:00"
+  }
+ ],
+ "lessons": "No follow-through feedback yet, so these are assumptions: this person is likelier to act in the morning, when intention is observed and energy is fresh, and during physical or social opportunity windows. Avoid 17:30-17:50 intention-not-to-act, midday low self-efficacy, rainy slots and late evenings. Put demanding exercise on weekend mornings with ample free time, and social tasks where social opportunity coincides."
+}

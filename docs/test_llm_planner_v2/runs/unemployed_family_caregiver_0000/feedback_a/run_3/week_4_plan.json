@@ -1,0 +1,45 @@
+{
+ "placements": [
+  {
+   "task": "W4T07",
+   "date": "2026-07-27",
+   "start": "18:40"
+  },
+  {
+   "task": "W4T06",
+   "date": "2026-07-27",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T08",
+   "date": "2026-07-28",
+   "start": "17:30"
+  },
+  {
+   "task": "W4T02",
+   "date": "2026-07-29",
+   "start": "12:00"
+  },
+  {
+   "task": "W4T01",
+   "date": "2026-07-29",
+   "start": "18:40"
+  },
+  {
+   "task": "W4T04",
+   "date": "2026-07-30",
+   "start": "17:30"
+  },
+  {
+   "task": "W4T05",
+   "date": "2026-07-30",
+   "start": "18:00"
+  },
+  {
+   "task": "W4T03",
+   "date": "2026-07-31",
+   "start": "18:40"
+  }
+ ],
+ "lessons": "Completion stays high (about 87%). Early-evening slots (about 18:40) were very reliable (18-19/20), as were midday psychological-capability slots for planning and writing. Weaker results came from cardio in a context-free morning slot (14/20), a 17:30 walk (14/20) and a 13:00 scheduling task (15/20), so physical or effortful tasks carry more risk. I now try cardio in a dry, habitual early-evening slot to compare, put planning tasks early in the week, and use midday or evening for light tasks."
+}

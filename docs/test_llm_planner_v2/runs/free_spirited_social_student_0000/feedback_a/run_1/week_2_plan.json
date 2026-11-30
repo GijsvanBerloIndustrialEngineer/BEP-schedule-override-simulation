@@ -1,0 +1,18 @@
+{"placements": [
+{"task": "W2T01", "date": "2026-07-13", "start": "12:10"},
+{"task": "W2T02", "date": "2026-07-14", "start": "12:10"},
+{"task": "W2T03", "date": "2026-07-13", "start": "17:00"},
+{"task": "W2T04", "date": "2026-07-13", "start": "07:00"},
+{"task": "W2T05", "date": "2026-07-18", "start": "10:00"},
+{"task": "W2T06", "date": "2026-07-19", "start": "10:00"},
+{"task": "W2T07", "date": "2026-07-15", "start": "14:00"},
+{"task": "W2T08", "date": "2026-07-14", "start": "12:00"},
+{"task": "W2T09", "date": "2026-07-16", "start": "10:00"},
+{"task": "W2T10", "date": "2026-07-17", "start": "12:30"},
+{"task": "W2T11", "date": "2026-07-15", "start": "12:30"},
+{"task": "W2T12", "date": "2026-07-18", "start": "10:30"},
+{"task": "W2T13", "date": "2026-07-16", "start": "12:30"},
+{"task": "W2T14", "date": "2026-07-19", "start": "11:30"}
+],
+"lessons": "Week 1 rates were high (82-91%) for low-intensity tasks; afternoon and midday slightly beat morning. Assume this free-spirited, social student follows through best on short tasks anchored to midday breaks (12:00-13:30) and long weekend morning windows. Evenings are social and unreliable, so only one short task sits at 17:00. Tasks are spread one or two per day, avoiding stacking and early starts."
+}

@@ -1,0 +1,90 @@
+{
+ "placements": [
+  {
+   "task": "W3T01",
+   "date": "2026-07-23",
+   "start": "17:50"
+  },
+  {
+   "task": "W3T02",
+   "date": "2026-07-21",
+   "start": "17:40"
+  },
+  {
+   "task": "W3T03",
+   "date": "2026-07-26",
+   "start": "07:30"
+  },
+  {
+   "task": "W3T04",
+   "date": "2026-07-23",
+   "start": "06:30"
+  },
+  {
+   "task": "W3T05",
+   "date": "2026-07-24",
+   "start": "18:10"
+  },
+  {
+   "task": "W3T06",
+   "date": "2026-07-20",
+   "start": "07:10"
+  },
+  {
+   "task": "W3T07",
+   "date": "2026-07-26",
+   "start": "19:30"
+  },
+  {
+   "task": "W3T08",
+   "date": "2026-07-23",
+   "start": "18:10"
+  },
+  {
+   "task": "W3T09",
+   "date": "2026-07-22",
+   "start": "06:30"
+  },
+  {
+   "task": "W3T10",
+   "date": "2026-07-20",
+   "start": "18:40"
+  },
+  {
+   "task": "W3T11",
+   "date": "2026-07-26",
+   "start": "12:40"
+  },
+  {
+   "task": "W3T12",
+   "date": "2026-07-22",
+   "start": "17:50"
+  },
+  {
+   "task": "W3T13",
+   "date": "2026-07-22",
+   "start": "18:10"
+  },
+  {
+   "task": "W3T14",
+   "date": "2026-07-25",
+   "start": "10:00"
+  },
+  {
+   "task": "W3T15",
+   "date": "2026-07-20",
+   "start": "18:00"
+  },
+  {
+   "task": "W3T16",
+   "date": "2026-07-24",
+   "start": "06:30"
+  },
+  {
+   "task": "W3T17",
+   "date": "2026-07-25",
+   "start": "09:00"
+  }
+ ],
+ "lessons": "Completion stays high (about 90%) across slots, so differences are small and partly noise. Intention-observed mornings and dry evenings with physical opportunity did well (week 2: 17-20 of 20). Preparation at 06:30 without observed intention did worst (15/20). Keep physical tasks in dry 17:40-18:40 windows, reflective tasks in intention mornings or habitual evenings, longer tasks on weekend mornings. Avoid low self-efficacy midday and rainy late evenings. Spread tasks to about 2-3 per day."
+}
