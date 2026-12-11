@@ -12,7 +12,7 @@ For every person:
     python v2/src/sensitivity_population.py [--replications 10] [--workers 10]
     python v2/src/sensitivity_population.py --plot-only     # redraw from the CSV
 
-Output (default docs/sensitivity_30_calendars/):
+Output (default results/v2_sensitivity_30_calendars/):
   results_per_person.csv   one row per person x setting (mean over replications)
   summary.xlsx             aggregated tables
   fig_*.png                charts
@@ -138,9 +138,9 @@ def load_rows(out):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--ics-dir", default=str(REPO / "calendar_bench_population" / "ics"))
-    ap.add_argument("--persons-dir", default=str(REPO / "calendar_bench_population" / "persons"))
-    ap.add_argument("--out", default=str(REPO / "docs" / "sensitivity_30_calendars"))
+    ap.add_argument("--ics-dir", default=str(REPO / "data" / "calendar_bench_population" / "ics"))
+    ap.add_argument("--persons-dir", default=str(REPO / "data" / "calendar_bench_population" / "persons"))
+    ap.add_argument("--out", default=str(REPO / "results" / "v2_sensitivity_30_calendars"))
     ap.add_argument("--replications", type=int, default=10)
     ap.add_argument("--workers", type=int, default=10)
     ap.add_argument("--plot-only", action="store_true")

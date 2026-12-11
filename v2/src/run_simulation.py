@@ -7,7 +7,6 @@ Writes to output.dir of the config (default v2/output/):
   <calendar>_v2_simulation.xlsx      KPI summary, replications, changes,
                                      decisions, tasks, parameters, traits
   <calendar>_v2_executed_run1.ics    executed calendar of replication 1
-  <calendar>_v2_calendar_bench/      plan + executed run(s) as calendar-bench JSON
 """
 
 import argparse
@@ -16,7 +15,6 @@ from pathlib import Path
 
 from common import (
     load_setup, triggers_of, summarise, write_workbook, write_executed_ics,
-    write_cb_json,
 )
 from model_v2 import DEFAULT_CONFIG, intercepts, load_config
 from simulation_v2 import run_replication, replication_kpis
@@ -125,13 +123,6 @@ def main(argv=None):
         written.append(write_executed_ics(
             results[r], setup["context_events"],
             out_dir / f"{stem}_v2_executed_run{r + 1}.ics", r + 1))
-    if config["output"].get("calendar_bench_json"):
-        jdir = out_dir / f"{stem}_v2_calendar_bench"
-        pid = setup["person_id"]
-        written.append(write_cb_json(setup["tasks"], setup, jdir / "plan" / f"{pid}.json"))
-        for r in range(n_ics):
-            written.append(write_cb_json(results[r]["calendar"].blocks, setup,
-                                         jdir / f"executed_run{r + 1}" / f"{pid}.json"))
 
     print("\nFiles written:")
     for p in written:

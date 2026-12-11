@@ -7,10 +7,10 @@ a fresh LLM instance that sees only the prompt file):
 
     python v2/llm_planner/llm_planner_test.py prompt  --person P --variant static   --week W
     python v2/llm_planner/llm_planner_test.py prompt  --person P --variant learning --week W
-        -> docs/test_llm_planner/runs/<P>/<variant>/week_<W>_prompt.md
+        -> results/llm_planner_test_1/runs/<P>/<variant>/week_<W>_prompt.md
         the LLM writes          .../week_<W>_plan.json
     python v2/llm_planner/llm_planner_test.py evaluate [--replications 10]
-        -> KPIs, charts and tables in docs/test_llm_planner/
+        -> KPIs, charts and tables in results/llm_planner_test_1/
 
 Variants:
   static    every week the same kind of prompt: profile, free windows,
@@ -51,9 +51,9 @@ from model_v2 import load_config  # noqa: E402
 from simulation_v2 import run_replication  # noqa: E402
 from sensitivity_population import person_traits, persona_from_traits  # noqa: E402
 
-OUT = REPO / "docs" / "test_llm_planner"
+OUT = REPO / "results" / "llm_planner_test_1"
 RUNS = OUT / "runs"
-POP = REPO / "calendar_bench_population"
+POP = REPO / "data" / "calendar_bench_population"
 PERSONS = ["diligent_anxious_active_0000", "free_spirited_social_student_0000",
            "unemployed_family_caregiver_0000"]
 WEEKS = 8

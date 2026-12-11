@@ -1,6 +1,6 @@
 # Conceptual Model: Dynamic Event-Driven Override Simulation
 
-This document describes the target design of the simulation. It is a digital version of the hand-drawn sketch below. For what the code does **today**, see the [manual](../MANUAL.md).
+This document describes the target design of the simulation. It is a digital version of the hand-drawn sketch below. For what the code does **today**, see the [manual](MANUAL.md).
 
 <details>
 <summary>Original sketch</summary>
@@ -145,11 +145,11 @@ Task context (the `[ctx:...]` annotations) and persona characteristics are added
 
 | Model step | Code | Status |
 |---|---|---|
-| 1. Read ICS | `load_calendar()` in `src/simulation.py`; tasks and context split | Done |
-| 2. Relevant task or trigger | `generate_arrivals()` (Poisson, D1) and the active-task rules in `run_replication()` (D2, D9), `src/override_simulation.py` | Done |
-| 3. Override probability | `action_probabilities()` in `src/override_model.py`: multinomial logit (D3–D6, D10) | Done |
+| 1. Read ICS | `load_calendar()` in `v1/src/simulation.py`; tasks and context split | Done |
+| 2. Relevant task or trigger | `generate_arrivals()` (Poisson, D1) and the active-task rules in `run_replication()` (D2, D9), `v1/src/override_simulation.py` | Done |
+| 3. Override probability | `action_probabilities()` in `v1/src/override_model.py`: multinomial logit (D3–D6, D10) | Done |
 | 4. Execute action | `run_replication()`: postpone, skip, replace on the remaining part of the task (D7, D8) | Done |
-| 5. Update calendar / loop | `ExecutedCalendar` in `src/override_simulation.py`; every arrival sees the executed calendar | Done |
+| 5. Update calendar / loop | `ExecutedCalendar` in `v1/src/override_simulation.py`; every arrival sees the executed calendar | Done |
 | Output | KPIs and confidence intervals (D13, D14), executed `.ics` and change list (D12) | Done |
 
 ---
@@ -163,4 +163,4 @@ Task context (the `[ctx:...]` annotations) and persona characteristics are added
 | **Postpone and replace rules** | Postpone: next free slot on the same day that respects the temporal rules, otherwise skip (D7). Replace: a generic `UNPLANNED` block of the same length (D8). |
 | **Earlier overrides** | They **lower** the next override probability (negative coefficient), counted over the same day and capped at 3 (D5). |
 
-The full list of decisions is in [REPORT.md](REPORT.md), section 4. How the code implements them is in the [manual](../MANUAL.md).
+The full list of decisions is in [v1_development_notes.md](v1_development_notes.md), section 4. How the code implements them is in the [manual](MANUAL.md).

@@ -72,7 +72,6 @@ def load_config(path=DEFAULT_CONFIG):
     out = config.setdefault("output", {})
     out["dir"] = (base / (out.get("dir") or "../output")).resolve()
     out.setdefault("executed_ics_replications", 1)
-    out.setdefault("calendar_bench_json", True)
     hs = config.setdefault("health_scenario", {})
     hs["solutions"] = {
         name: (base / folder).resolve()
