@@ -7,14 +7,14 @@
 #                 PARAMETERS.md); the size is still an assumption
 #   [CB]          taken from the calendar-bench experiment configs
 #
-# Version 1's config (../../config/override_config.yaml) is not read.
+# Version 1's config (../../v1/config/override_config.yaml) is not read.
 
 # calendar-bench experiment folder; relative to this file. [CB]
-experiment_dir: ../../calendar_bench_configs/experiments/healthy_lifestyle_promotion
+experiment_dir: ../../data/calendar_bench_configs/experiments/healthy_lifestyle_promotion
 
 # Planned calendar used when no .ics is given on the command line; relative
-# to this file. data/ is not tracked by git (see the root .gitignore).
-default_calendar: ../../data/diligent_anxious_active_0000.ics
+# to this file.
+default_calendar: ../../data/calendar_bench_population/ics/diligent_anxious_active_0000.ics
 
 horizon_source: experiment   # experiment | calendar
 
@@ -35,9 +35,8 @@ replications:
   base_seed: 42
 
 output:
-  dir: ../output              # relative to this file
+  dir: ../output              # relative to this file (v2/output/, not tracked by git)
   executed_ics_replications: 1
-  calendar_bench_json: true
 
 # ------------------------------------------------------------------
 # Persona traits (NEW in v2)
@@ -175,7 +174,7 @@ override_model:
     # Replacement (D8, CHANGED): what the person does instead. Weight =
     # base_weight * product of multipliers of the active contexts and
     # traits. `event` is the calendar-bench catalog event the block gets
-    # (exported to calendar-bench JSON); null = not a catalog event.
+    # null = not a catalog event.
     # max_minutes caps the replacement; the rest of the slot stays free.
     # [ASSUMPTION]
     replacements:
@@ -242,8 +241,8 @@ health_scenario:
   # "scheduled" list). Used by `sensitivity.py --health-method <name>` to put
   # the health tasks in the calendar. Relative to this file.
   solutions:
-    human_coach: ../data/scenario_solutions/human_coach
-  health_task_catalog: ../data/health_task_catalog.json
+    human_coach: ../../data/health_scenario/scenario_solutions/human_coach
+  health_task_catalog: ../../data/health_scenario/health_task_catalog.json
   # Health tasks can always get an override, also concurrent ones.
   notify_health_tasks: null   # null = use notification_share
   seed: 20260701

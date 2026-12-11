@@ -1,7 +1,7 @@
 """
 Test v2: does the LLM planner really *learn* from the executed calendar?
 
-The first test (llm_planner_test.py, docs/test_llm_planner/) found a small gain of
+The first test (llm_planner_test.py, results/llm_planner_test_1/) found a small gain of
 the learning variant, but no learning curve: the gain did not grow over the weeks,
 and its size was close to the noise. Three weaknesses are fixed here:
 
@@ -23,7 +23,7 @@ Workflow (the LLM is called outside this script, one fresh instance per prompt):
     python v2/llm_planner/llm_planner_test_v2.py setup
     python v2/llm_planner/llm_planner_test_v2.py status
     python v2/llm_planner/llm_planner_test_v2.py prompt --person P --variant learning --run 1 --week W
-        -> docs/test_llm_planner_v2/runs/<P>/<dir>/run_<r>/week_<W>_prompt.md   (LLM writes ..._plan.json)
+        -> results/llm_planner_test_2/runs/<P>/<dir>/run_<r>/week_<W>_prompt.md   (LLM writes ..._plan.json)
     python v2/llm_planner/llm_planner_test_v2.py check  --person P --variant learning --run 1 --week W
     python v2/llm_planner/llm_planner_test_v2.py evaluate --replications 20
 
@@ -48,7 +48,7 @@ sys.path.insert(0, str(HERE))
 import llm_planner_test as T  # noqa: E402  (setup, prompt parts, validation, simulation)
 from health_tasks import health_block  # noqa: E402
 
-OUT = T.REPO / "docs" / "test_llm_planner_v2"
+OUT = T.REPO / "results" / "llm_planner_test_2"
 RUNS_DIR = OUT / "runs"
 PERSONS, WEEKS = T.PERSONS, T.WEEKS
 RUNS = 3

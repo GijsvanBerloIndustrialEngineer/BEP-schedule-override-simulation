@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-V1_SRC = Path(__file__).resolve().parents[2] / "src"
+V1_SRC = Path(__file__).resolve().parents[2] / "v1" / "src"
 if str(V1_SRC) not in sys.path:
     sys.path.insert(0, str(V1_SRC))
 
@@ -22,7 +22,6 @@ from openpyxl.utils import get_column_letter  # noqa: E402
 from calendar_bench_link import load_experiment  # noqa: E402  (v1)
 from rules import parse_rules  # noqa: E402  (v1)
 from simulation import load_calendar, calendar_horizon  # noqa: E402  (v1)
-from calendar_bench_export import write_calendar_bench_json  # noqa: E402  (v1)
 from override_simulation import summarise_kpis, t_quantile_975  # noqa: E402  (v1)
 
 from model_v2 import parameters_for  # noqa: E402
@@ -121,7 +120,7 @@ def write_workbook(path, sheets):
 
 
 # ============================================================
-# EXECUTED CALENDAR: .ics AND calendar-bench JSON
+# EXECUTED CALENDAR (.ics)
 # ============================================================
 
 def write_executed_ics(result, context_events, path, replication):
@@ -164,28 +163,3 @@ def write_executed_ics(result, context_events, path, replication):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(cal.to_ical())
     return path
-
-
-def calendar_bench_blocks(blocks):
-    """
-    Blocks for the calendar-bench persona JSON: planned catalog events, and
-    replacement activities that are catalog events (e.g. napping). Health
-    tasks and non-catalog replacements are left out.
-    """
-    out = []
-    for b in blocks:
-        if b.get("category") == "health":
-            continue
-        if b.get("kind") == "replacement":
-            if not b.get("catalog_event"):
-                continue
-            b = dict(b, kind="task", event=b["catalog_event"],
-                     label=b["catalog_event"])
-        out.append(b)
-    return out
-
-
-def write_cb_json(blocks, setup, path):
-    return write_calendar_bench_json(
-        calendar_bench_blocks(blocks), setup["context_events"],
-        setup["horizon"], setup["person_id"], setup["persona_id"] or "", path)

@@ -8,7 +8,7 @@ Version 1 (`../src`, `../config`) shows that the mechanism works. Version 2 has 
 |---|---|
 | Probabilities and β's are assumptions, not fitted | Still not fitted (there is no execution data). Every parameter is now documented with its source status and literature for its direction in [PARAMETERS.md](PARAMETERS.md), and covered by a sensitivity analysis (`src/sensitivity.py`). |
 | Context (`[ctx]`) and persona traits are not inputs | The logit has context covariates (energy, mood, stress, location, weather, self-efficacy, intention) read from the `[ctx:...]` episodes at the decision moment, a tired × intensity term, and the Big Five traits of the persona from `persona_config.yaml` (`src/model_v2.py`). |
-| Replacing always gives a generic `UNPLANNED` block | A concrete activity (rest, snack, socialise, read, screen time, walk outside) is drawn with weights that depend on the active context and the traits. Most map onto calendar-bench catalog events, so they appear in the calendar-bench JSON export. |
+| Replacing always gives a generic `UNPLANNED` block | A concrete activity (rest, snack, socialise, read, screen time, walk outside) is drawn with weights that depend on the active context and the traits. Most map onto calendar-bench catalog events. |
 | Postponing only within the same day | **Replanning looks at a week**: the next feasible slot is searched over a rolling 7-day window (`postpone_window`; `calendar_week` = until Sunday, `same_day` = v1). |
 
 Also new:
@@ -22,7 +22,7 @@ Also new:
 From the repository root (Python 3.9+):
 
 ```bash
-pip install -r v2/requirements.txt
+pip install -r requirements.txt
 ```
 
 ```bash
@@ -33,20 +33,18 @@ python v2/src/run_simulation.py
 python v2/src/sensitivity.py --replications 10
 ```
 
-Without a calendar argument, the scripts use `default_calendar` from [`config/v2_config.yaml`](config/v2_config.yaml) (`data/diligent_anxious_active_0000.ics`, which is not in git; pass another `.ics` as the first argument). Output goes to `v2/output/` (not in git). Run times on a laptop: about 1 min and 9 min.
+Without a calendar argument, the scripts use `default_calendar` from [`config/v2_config.yaml`](config/v2_config.yaml) (`data/calendar_bench_population/ics/diligent_anxious_active_0000.ics`; pass another `.ics` as the first argument). Output goes to `v2/output/` (not in git). Run times on a laptop: about 1 min and 9 min.
 
 | Script | Output |
 |---|---|
-| `run_simulation.py` | `<calendar>_v2_simulation.xlsx` (KPIs with 95% CI, changes incl. replacement activity and days moved, decisions with active context, persona traits, parameters), executed `.ics`, calendar-bench JSON |
+| `run_simulation.py` | `<calendar>_v2_simulation.xlsx` (KPIs with 95% CI, changes incl. replacement activity and days moved, decisions with active context, persona traits, parameters) and the executed `.ics` |
 | `sensitivity.py` | `<calendar>_sensitivity.xlsx/.csv`, `_sensitivity_tornado.png`: one-at-a-time low/high per parameter group, plus the **ablation** (v1 inputs → + context → + persona → both) |
 
 `sensitivity.py --health-method human_coach` runs the same analysis with the health tasks in the calendar and adds *Health completion* as a KPI.
 
 ## Health tasks
 
-calendar-bench publishes the output of the **human coach** (`human_coach_schedules/`) for all 30 persons; they are in `data/scenario_solutions/human_coach/`. `sensitivity.py --health-method human_coach` adds those health tasks to the calendar and reports *Health completion*.
-
-Comparing planning methods is not done in this repository: the plan is to run the override simulation inside calendar-bench, so each calendar-bench planner gets execution KPIs there.
+calendar-bench publishes the output of the **human coach** (`human_coach_schedules/`) for all 30 persons; they are in [`data/health_scenario/`](../data/health_scenario/README.md). `sensitivity.py --health-method human_coach` adds those health tasks to the calendar and reports *Health completion*.
 
 ## Files
 
@@ -54,19 +52,18 @@ Comparing planning methods is not done in this repository: the plan is to run th
 v2/
 ├── README.md
 ├── PARAMETERS.md                 # every parameter: value, source status, literature, sensitivity range
-├── requirements.txt
-├── config/v2_config.yaml
-├── data/                         # copied from calendar-bench (MIT), see data/README.md
-│   ├── scenario_solutions/human_coach/diligent_anxious_active_0000.json
-│   └── health_task_catalog.json
+├── config/v2_config.yaml         # all settings of version 2
 ├── src/
 │   ├── model_v2.py               # logit with context + persona, replacement choice
 │   ├── simulation_v2.py          # event loop: triggers, week-long replanning, replacements
-│   ├── health_tasks.py           # health tasks from calendar-bench solution files
-│   ├── common.py                 # setup, Excel/.ics/JSON output
-│   ├── run_simulation.py         # entry: one calendar
-│   └── sensitivity.py            # OAT + ablation
-└── tools/import_calendar_bench.py   # copies inputs from a calendar-bench checkout (read-only)
+│   ├── health_tasks.py           # health tasks from the human coach solution files
+│   ├── common.py                 # setup, Excel and .ics output
+│   ├── run_simulation.py         # entry point: one calendar
+│   ├── sensitivity.py            # one-at-a-time sensitivity + ablation, one calendar
+│   ├── sensitivity_population.py # the same over all 30 calendars
+│   └── sensitivity_population_report.py  # charts and tables for the 30-calendar run
+├── llm_planner/                  # LLM planner tests (results in ../results/llm_planner_test_*)
+└── tools/import_calendar_bench.py   # copies the health-scenario inputs from a calendar-bench checkout
 ```
 
 ## Known limitations of v2

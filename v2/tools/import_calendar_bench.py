@@ -6,11 +6,11 @@ is only READ, never changed. This script
 
 1. copies the human coach schedules of the healthy-lifestyle experiment
    (src/experiments/persona/healthy_lifestyle_promotion/human_coach_schedules)
-   to v2/data/scenario_solutions/human_coach/, and
+   to data/health_scenario/scenario_solutions/human_coach/, and
 2. extracts, for every health task that appears in those schedules, its
    domain, sub-class, difficulty level and ontology context links from
    src/assets/ontologies/HealthTasks_*.json into
-   v2/data/health_task_catalog.json.
+   data/health_scenario/health_task_catalog.json.
 
 Usage:
     python v2/tools/import_calendar_bench.py --calendar-bench path/to/calendar-bench
@@ -52,7 +52,7 @@ def main(argv=None):
     if not schedules.is_dir() or not ontologies:
         sys.exit(f"Not a calendar-bench checkout: {root}")
 
-    target = V2_DIR / "data" / "scenario_solutions" / "human_coach"
+    target = V2_DIR.parent / "data" / "health_scenario" / "scenario_solutions" / "human_coach"
     target.mkdir(parents=True, exist_ok=True)
     files = sorted(schedules.glob("*.json"))
     if args.persons:
@@ -83,7 +83,7 @@ def main(argv=None):
             "location_links": links.get("location", []),
             "energy_links": links.get("energy_state", []),
         }
-    out = V2_DIR / "data" / "health_task_catalog.json"
+    out = V2_DIR.parent / "data" / "health_scenario" / "health_task_catalog.json"
     out.write_text(json.dumps({
         "source": f"calendar-bench {ontology_file.relative_to(root).as_posix()} (MIT licence)",
         "tasks": catalog,

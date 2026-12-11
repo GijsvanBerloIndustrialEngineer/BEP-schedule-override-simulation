@@ -21,7 +21,7 @@ import sys
 from datetime import timedelta
 from pathlib import Path
 
-V1_SRC = Path(__file__).resolve().parents[2] / "src"
+V1_SRC = Path(__file__).resolve().parents[2] / "v1" / "src"
 if str(V1_SRC) not in sys.path:
     sys.path.insert(0, str(V1_SRC))
 
